@@ -1,65 +1,40 @@
 <a href="https://mustafaeneskaya.com/en/"><img src="assets/banner.webp" width="100%" alt="Mustafa Enes Kaya, mechatronics engineer. Engineering, software and project delivery from one engineer. mustafaeneskaya.com"></a>
 
-<p align="center">
-  <a href="https://mustafaeneskaya.com/en/"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mustafaeneskaya"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:contact@mustafaeneskaya.com"><b>contact@mustafaeneskaya.com</b></a>
-</p>
+Mechatronics engineer in Istanbul, combining engineering, software, data and project management. Led the Quasar Motion venture end to end, from idea to prototype and from patent application to jury presentation.
 
-Multidisciplinary mechatronics engineer in Istanbul, combining engineering, software, data and project management: products and prototypes, AI, websites, data reporting, venture, grant and patent preparation.
+**[Website](https://mustafaeneskaya.com/en/)** · [Türkçe](https://mustafaeneskaya.com/) · [Deutsch](https://mustafaeneskaya.com/de/) · [CV](https://mustafaeneskaya.com/Mustafa_Enes_Kaya_CV_EN.pdf) · [LinkedIn](https://www.linkedin.com/in/mustafaeneskaya) · [contact@mustafaeneskaya.com](mailto:contact@mustafaeneskaya.com)
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://mustafaeneskaya.com/en/"><img src="assets/quasar-motion.webp" width="100%" alt="A walking person of dots, with strands of light from the bands on wrist and ankle"></a>
-      <h3>Quasar Motion</h3>
-      A wearable system that follows walking from the wrist and ankle and is designed to alert the user when the gait deviates. It grew out of the TÜBİTAK 2209-B prototype MotionMate. Patent application filed, accepted to the İTÜ Çekirdek Acceleration Program.<br><br>
-      <b>Role:</b> project lead
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://mustafaeneskaya.com/en/#smart-bin"><img src="assets/smart-bin.webp" width="100%" alt="The head of the Smart Bin looks at a can on its tray"></a>
-      <h3>Quasar Smart Bin</h3>
-      A sorting system that recognises waste by camera and routes it to the right compartment. Image processing and motion control run on the device, with no internet connection. Patent application filed.<br><br>
-      <b>Role:</b> product development and patent specification
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SametEge/REngine"><img src="assets/rengine.webp" width="100%" alt="The hummingbird logo of REngine"></a>
-      <h3><a href="https://github.com/SametEge/REngine">REngine</a></h3>
-      A free 3D game engine and editor written in Rust, led by <a href="https://github.com/SametEge">Samet Ege Derin</a>. Games are built without writing code and exported with one click.<br><br>
-      <b>Contributor:</b> found gaps in the skills, the AI connections, the logos and the interface
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mustafaeneskayaeng/led-companion"><img src="assets/led-companion.webp" width="100%" alt="The main screen of LED Companion with a pixel clock and the weather"></a>
-      <h3><a href="https://github.com/mustafaeneskayaeng/led-companion">LED Companion</a></h3>
-      A Windows app for iPixel Color Bluetooth LED panels: Spotify playback, a pixel clock with weather, images, text and GIFs, with an optional ESP32 bridge.<br><br>
-      <a href="https://github.com/mustafaeneskayaeng/led-companion/releases/latest"><b>Download the latest release</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://mustafaeneskaya.com/en/#services"><img src="assets/website.webp" width="100%" alt="Eight small sculptures of dots, one for each service"></a>
-      <h3><a href="https://mustafaeneskaya.com/en/">mustafaeneskaya.com</a></h3>
-      The portfolio site, with a real-time 3D scene of dots, eight sculptures that exist only as formulas, and pages in Turkish, English and German.<br><br>
-      <b>Built with:</b> Next.js, React, Three.js, WebGL
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/SametEge/AlazOS"><img src="assets/alazos.webp" width="100%" alt="The flame logo of AlazOS"></a>
-      <h3><a href="https://github.com/SametEge/AlazOS">AlazOS</a></h3>
-      A Linux-based operating system with a desktop to be written in Rust, led by Samet Ege Derin. In early development.<br><br>
-      <b>Team member:</b> graphics card and hardware compatibility, performance testing, work plan
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://mustafaeneskaya.com/en/"><img src="assets/quasar-motion.webp" width="410" alt="Quasar Motion, in development. Follows walking from the wrist and ankle and is designed to alert the user when the gait deviates. Project lead, patent application filed."></a>
+  <a href="https://mustafaeneskaya.com/en/#smart-bin"><img src="assets/smart-bin.webp" width="410" alt="Quasar Smart Bin, prototype. Recognises waste by camera and routes it to the right compartment, without internet. Product development, patent application filed."></a>
+  <a href="https://github.com/mustafaeneskayaeng/led-companion"><img src="assets/led-companion.webp" width="410" alt="LED Companion, released. Turns a Bluetooth LED panel into a clock with weather, Spotify, pictures, text and GIFs. Python, Bluetooth LE, ESP32."></a>
+  <a href="https://github.com/SametEge/REngine"><img src="assets/rengine.webp" width="410" alt="REngine, contributor. A free 3D engine and editor in Rust, led by Samet Ege Derin. Found gaps in its AI connections, skills, logos and interface."></a>
+  <a href="https://mustafaeneskaya.com/en/"><img src="assets/website.webp" width="410" alt="mustafaeneskaya.com, live. Real-time 3D in the browser, drawn from dots, in Turkish, English and German. Next.js, React, Three.js, WebGL."></a>
+  <a href="https://github.com/SametEge/AlazOS"><img src="assets/alazos.webp" width="410" alt="AlazOS, early development. A Linux-based system with a desktop in Rust, led by Samet Ege Derin. Team member: hardware tests and work plan."></a>
+</p>
+
+[Download LED Companion for Windows](https://github.com/mustafaeneskayaeng/led-companion/releases/latest) · [Try REngine](https://github.com/SametEge/REngine#download-rengine-for-windows)
+
+## Services
+
+<p align="center">
+  <a href="https://mustafaeneskaya.com/en/services/product-and-prototype-development/"><img src="assets/service-1.webp" width="410" alt="Product and prototype development. Working prototypes from sensors, embedded software and mechanics."></a>
+  <a href="https://mustafaeneskaya.com/en/services/software-and-automation/"><img src="assets/service-2.webp" width="410" alt="Software and automation. Desktop applications, device integration, process automation."></a>
+  <a href="https://mustafaeneskaya.com/en/services/ai-solutions/"><img src="assets/service-3.webp" width="410" alt="AI solutions. Image recognition and AI tools in business processes."></a>
+  <a href="https://mustafaeneskaya.com/en/services/websites-and-3d-presentation/"><img src="assets/service-4.webp" width="410" alt="Websites and 3D presentation. Corporate websites and interactive 3D presentations."></a>
+  <a href="https://mustafaeneskaya.com/en/services/power-bi-and-data-reporting/"><img src="assets/service-5.webp" width="410" alt="Data and reporting. Analysis and dashboards in Power BI and Excel."></a>
+  <a href="https://mustafaeneskaya.com/en/services/product-and-project-management/"><img src="assets/service-6.webp" width="410" alt="Product and project management. Requirements, feasibility, work plan, delivery tracking."></a>
+  <a href="https://mustafaeneskaya.com/en/services/venture-and-grant-preparation/"><img src="assets/service-7.webp" width="410" alt="Venture and grant preparation. Business plan, budget, market validation, jury presentation."></a>
+  <a href="https://mustafaeneskaya.com/en/services/patent-application-files/"><img src="assets/service-8.webp" width="410" alt="Patent application files. Description, claims and abstract, without legal representation."></a>
+</p>
 
 ## Tools
 
-<table>
-  <tr><td><b>AI</b></td><td>Claude Code, Codex, Gemini</td></tr>
-  <tr><td><b>Software and data</b></td><td>Python, C++, Rust, SQL, OpenCV, NumPy, scikit-learn, Git</td></tr>
-  <tr><td><b>Hardware and embedded</b></td><td>Arduino, ESP32, Raspberry Pi, PIC, Bluetooth LE</td></tr>
-  <tr><td><b>Product and project</b></td><td>Jira, Notion, Power BI, Power Query, Excel</td></tr>
-</table>
+**AI** Claude Code, Codex, Gemini<br>
+**Software and data** Python, C++, Rust, SQL, OpenCV, NumPy, scikit-learn, Git<br>
+**Hardware and embedded** Arduino, ESP32, Raspberry Pi, PIC, Bluetooth LE<br>
+**Product and project** Jira, Notion, Power BI, Power Query, Excel
+
+<a href="https://mustafaeneskaya.com/en/#contact"><img src="assets/contact.webp" width="100%" alt="Let’s discuss your project. Based in Istanbul, working on projects in Türkiye and abroad. contact@mustafaeneskaya.com"></a>
