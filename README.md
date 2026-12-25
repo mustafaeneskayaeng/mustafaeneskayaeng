@@ -57,9 +57,9 @@ Multidisciplinary mechatronics engineer in Istanbul, combining engineering, soft
 
 ## Tools
 
-| | |
-|:--|:--|
-| **AI** | Claude Code, Codex, Gemini |
-| **Software and data** | Python, C++, Rust, SQL, OpenCV, NumPy, scikit-learn, Git |
-| **Hardware and embedded** | Arduino, ESP32, Raspberry Pi, PIC, Bluetooth LE |
-| **Product and project** | Jira, Notion, Power BI, Power Query, Excel |
+<table>
+  <tr><td><b>AI</b></td><td>Claude Code, Codex, Gemini</td></tr>
+  <tr><td><b>Software and data</b></td><td>Python, C++, Rust, SQL, OpenCV, NumPy, scikit-learn, Git</td></tr>
+  <tr><td><b>Hardware and embedded</b></td><td>Arduino, ESP32, Raspberry Pi, PIC, Bluetooth LE</td></tr>
+  <tr><td><b>Product and project</b></td><td>Jira, Notion, Power BI, Power Query, Excel</td></tr>
+</table>
